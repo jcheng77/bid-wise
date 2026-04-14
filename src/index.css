@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-brand-primary: #1a1a1a;
+  --color-brand-accent: #c2a87e; /* Gold/Champagne accent */
+  --color-status-caution: #f59e0b;
+  --color-status-positive: #10b981;
+  --color-status-negative: #ef4444;
+}
+
+@layer base {
+  body {
+    @apply bg-[#f8f7f4] text-brand-primary font-sans antialiased;
+  }
+}
+
+.report-container {
+  @apply max-w-5xl mx-auto my-12 bg-white shadow-2xl overflow-hidden relative;
+  aspect-ratio: 1 / 1.414; /* A4-ish ratio */
+}
+
+.section-title {
+  @apply font-serif italic text-sm uppercase tracking-widest text-gray-400 mb-4;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-sm border border-gray-100;
+}
